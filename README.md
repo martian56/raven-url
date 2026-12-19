@@ -10,7 +10,7 @@ query map on top. No third-party dependencies.
 
 ```toml
 [dependencies]
-"github.com/martian56/raven-url" = "v0.10.0"
+"github.com/martian56/raven-url" = "v0.11.0"
 ```
 
 ## Usage
